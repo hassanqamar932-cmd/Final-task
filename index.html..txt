@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rawan's Digital World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to Rawan's Digital World 💗</h1>
+        <p>Discover the World of Internet and Technology</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#technology">Technology</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home">
+        <h2>Hello Everyone! ✨</h2>
+        <p>Welcome to my educational website. Here, we explore the amazing world of the Internet and modern technology.</p>
+        <button id="welcomeBtn">Click Here 💕</button>
+        <p id="message"></p>
+    </section>
+
+    <section id="about">
+        <h2>About the Internet</h2>
+        <p>The Internet is a global network that connects millions of computers and devices. It helps people communicate, learn, and share information easily.</p>
+    </section>
+
+    <section id="technology">
+        <h2>Modern Technology</h2>
+        <p>Technology plays an important role in our daily lives. It makes education, communication, and work easier and faster.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Thank You for Visiting! 🌷</h2>
+        <p>Created by Qamar Hassan </p>
+    </section>
+
+    <footer>
+        <p>©️ 2026 Qamar's Digital World</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
